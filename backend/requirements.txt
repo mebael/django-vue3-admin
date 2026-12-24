@@ -1,4 +1,4 @@
-Django==4.2.14
+Django==5.2.20
 django-comment-migrate==0.1.7
 django-cors-headers==4.4.0
 django-filter==24.2
